@@ -1,0 +1,2450 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 120px;
+    width: 100vw;
+    height: 76px;
+    margin: 0 auto;
+    border-bottom: 1px solid #EFF5FB;
+    box-shadow: inset 0 -2px 0 0 #EFF5FB;
+}
+
+.header__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.header__link {
+    font-size: 14px;
+    color: black;
+    text-decoration: none;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.header__link-navigation img {
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.header__button {
+    background-color: #E3F5F5;
+    color: #03B2A5;
+    width: 230px;
+    min-height: 48px;
+    border: none;
+    font-weight: 700;
+    font-size: 16px;
+    margin-left: 164px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.header__burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 18px;
+    height: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1000;
+    position: relative;
+    margin-left: auto;
+}
+
+.header__burger-line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #03B2A5; 
+    border-radius: 1px;
+    transition: all 0.3s ease;
+}
+
+.header__logo {
+    margin-right: 51px;
+}
+.breadcrumbs {
+    margin: 16px 0 0 126px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.breadcrumbs__link {
+    color: #b3b3b3;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.breadcrumbs__separator {
+    color: #b3b3b3;
+}
+
+.psychologist-sidebar {
+    position: absolute;
+    top: 160px;
+    right: 120px;
+    width: 320px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.psychologist-card{
+    background-color: #E6F0FD;
+    width: 282px;
+    height: 512px;
+    position: relative;
+    border-radius: 16px; 
+    padding: 24px; 
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.loading-text{
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.loading-description{
+    font-size: 14px;
+    text-align: center;
+    
+}
+.psychologist__button{
+    background-color: #35B3A9;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+   width: 234px;
+   padding: 12px 16px;
+   border: none;
+   border-radius: 4px;
+   margin-top: 24px;
+   margin-bottom: 24px;
+   cursor: pointer;
+}
+.psychologist-card-second {
+    background: white;
+    border-radius: 16px;
+    width: 282px;
+    height: 481px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    padding-top: 24px;
+    margin-bottom: 28px;
+}
+
+.psychologist-card-second > img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+}
+
+.psychologist-card-second .psychologist-info {
+    padding: 16px 20px 20px;
+    
+}
+
+.psychologist-card-second .psychologist-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 4px 0;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.psychologist-card-second .psychologist-title-second {
+    font-size: 15px;
+    font-weight: 500;
+    color: #666;
+    margin: 0 0 12px 0;
+    text-align: center;
+}
+
+.psychologist-card-second .psychologist-stats {
+    font-size: 13px;
+    color: #888;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #F0F0F0;
+    text-align: center;
+}
+
+.psychologist-card-second .psychologist-stats strong {
+    font-weight: 600;
+    color: #555;
+}
+
+.psychologist-card-second .specialization-section {
+    margin-bottom: 20px;
+}
+
+.psychologist-card-second .specialization-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 12px 0;
+}
+
+.psychologist-card-second .specialization-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.psychologist-card-second .specialization-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #444;
+    line-height: 1.4;
+    position: relative;
+    padding-left: 20px;
+    list-style: none;
+}
+.psychologist-card-second .specialization-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 8px;
+    height: 8px;
+    background-color: #35B3A9;
+    border-radius: 50%;
+    transform: scale(1.0);
+}
+.psychologist-card-second .item-text {
+    flex: 1;
+}
+
+.psychologist-card-second .details-button-container {
+    margin-top: auto;
+}
+
+.psychologist-card-second .details-button {
+    width: 100%;
+    background: #35B3A9;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+   
+}
+
+.psychologist-card-second .details-button:hover {
+    background-color: #2a9c93;
+}
+
+.communication-tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: -10px 16px 12px;
+    width: fit-content;
+    position: absolute;
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 6px;
+    background-color:  rgba(243, 244, 248, 0.7);
+    border-radius: 6px;
+    border: 1px solid #F0F0F0;
+    font-size: 12px;
+    font-weight: 500;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.2s ease;
+    width: fit-content;
+}
+
+.tab-item:hover {
+    background: #F0F0F0;
+    border-color: #E0E0E0;
+}
+
+.tab-active {
+     background-color:  rgba(243, 244, 248, 0.7);
+    color: #333;
+    
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.psychologist-card-third{
+    width: 282px;
+    height: 292px;
+    margin-bottom: 32px;
+}
+.psychologist-card-fourth{
+    position: relative;
+    height: 304px;
+    width: 282px;
+    border: 3px solid #EFF5FB;
+    background-color: white;
+    border-radius: 16px;
+    padding: 32px;
+   gap: 16px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.psychologist-card-fourth-h4{
+    font-size: 18px;
+    font-weight: 700;
+    color: #2963A3;
+    margin: 0;
+}
+
+.psychologist-card-fourth-text{
+    font-size: 14px;
+    color: #011632;
+    width: 200px;
+    margin: 0;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+.psychologist-card-fourth-price{
+    font-size: 24px;
+    font-weight: 700;
+    color: #333333;
+    margin: 0;
+}
+
+.psychologist-card-fourth-btn{
+    background-color: #35B3A9;
+    padding: 12px 16px;
+    border-radius: 4px;
+    border: none;
+    width: 100%;
+    max-width: 108px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.psychologist-card-fourth-btn:hover {
+    background-color: #2a9c93;
+}
+.psychologist-card-fourth-gift{
+    position: absolute;
+    right: 0px;
+    bottom: 3px;
+    max-width: 100px;
+    width: auto;
+    height: auto;
+    
+}
+
+.article__date {
+    display: flex;
+    flex-direction: column; 
+    gap: 16px; 
+    align-items: flex-start;
+    margin-left: 120px;
+    margin-top: 54px;
+}
+.article-title {
+    margin: 0;
+    font-size: 48px; 
+    font-weight: bold;
+    color: #333333;
+    width: 690px;
+}
+.article__author{
+    font-size: 14px;
+    color: #494949;
+}
+.article__image{
+    width: 690px;
+    height: 331px;
+}
+.article__nav {
+    margin-left: 60px;
+    width: 588px;
+    margin-top: 24px;
+}
+
+.article__list {
+    padding-left: 0;
+    list-style: none;
+    width: 100%;
+}
+
+.article__item {
+    border-bottom: 1px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333333;
+    padding: 4px 0;
+}
+
+.article__link {
+    color: #333333;
+    display: block;
+    cursor: pointer;
+    text-decoration: underline;
+    line-height: 1.4;
+    position: relative;
+    padding-left: 25px;
+}
+.article__link_add{
+    display: none;
+}
+
+.article__link::before {
+    content: "•";
+    color: #03B2A5;
+    font-size: 40px; 
+    position: absolute;
+    left: 0;
+    top: 30%; 
+    transform: translateY(-50%);
+}
+
+
+.article__sublist {
+    margin: 4px 0 4px 40px; 
+    padding: 0;
+    list-style: none;
+    text-decoration: underline;
+}
+
+.article__subitem {
+    color: #333333;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    padding: 4px 0;
+    margin: 0;
+}
+.article__subitem:nth-child(1) {
+    padding-left: 20px;  
+}
+
+.article__subitem:nth-child(2) {
+    padding-left: 40px;  
+}
+
+.article__subitem:nth-child(3) {
+    padding-left: 60px;  
+}
+
+.article__title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.article__link:hover {
+    text-decoration: none;
+}
+.article-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #333333;
+}
+
+.article-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    width: 690px;
+    color: #333333;
+}
+
+.article-content strong {
+    font-weight: 700;
+}
+.quote {
+    font-style: italic; 
+    margin: 40px 0;
+    padding: 24px;
+    width: 690px;
+    color: #333333;
+    background-color: #F3F7FE;
+    border-radius: 16px;
+    font-size: 16px;
+    line-height: 1.6;
+    position: relative;
+}
+
+.quote cite {
+    font-style: normal; 
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+.quote::before {
+    content: "";
+    background-image: url('images/quotation.svg'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 55.78px; 
+    height: 36px;
+    position: absolute;
+    left: 24px;
+    top: 24px;
+}
+.article_content2 {
+    margin-left: 60px;
+    width: 690px;
+}
+
+.article_content2-h3{
+    font-weight: 700;
+    font-size: 24px;
+    margin-top: 24px;
+    color: #333333;
+}
+.article_content2-list,
+.article_content2-list2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-left: 0; 
+    margin-left: 0;
+    margin-bottom: 24px;
+}
+
+.article_content2-item,
+.article_content2-item2 {
+    color: #333333;
+    font-weight: 500;
+    font-size: 16px;
+    list-style: none;
+    position: relative;
+    padding-left: 25px; 
+    line-height: 1.4;
+}
+
+.article_content2-item::before,
+.article_content2-item2::before {
+    content: "•";
+    color: #03B2A5;
+    font-size: 40px; 
+    position: absolute;
+    left: 0;
+    top: 10%; 
+    transform: translateY(-50%);
+    line-height: 1;
+}
+.article_content2-title{
+    color: #868686;
+}
+.article_content2-content {
+    color: #333333;
+    font-size: 16px;
+}
+.quote2{
+    background: url(images/background.png);
+    background-position:45% center;
+    background-repeat: no-repeat;
+    padding: 24px 104px 48px 50px;
+    font-style: italic;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+.article_content2-paragraf{
+    color: #333333;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+.article_content2-block,
+ .article_content2-block-second{
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+.article_content2-block2{
+    color: #333333;
+    margin-bottom: 24px;
+}
+
+.article_ex1-top,
+.article_ex2-top {
+    padding: 24px;
+    background-color: #FEFAEC;
+    border-radius: 16px;
+}
+.article_ex1-title,
+.article_ex2-title,
+.article_ex3-title{
+    color: #333333;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+.article_content2-title2{
+    color: #333333;
+    font-size: 24px;
+}
+.article_content2-item2{
+    color: #333333;
+    font-size: 16px;
+    
+}
+.article_content2-paragraf3{
+    width: 572px;
+    color: #333333;
+}
+.article_content2-block-second2,
+.article_content2-paragraf4{
+    color: #333333;
+}
+.article__double{
+    width: 570px;
+    display: flex;
+    margin-top: 24px;
+    gap: 24px;
+}
+.article__double1-text,
+.article__double2-text{
+    font-size: 16px;
+    column-gap: #333333;
+    font-weight: 500;
+}
+.article__line-img{
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+.article__paragr{
+    font-size: 16px;
+    color: #333333;
+    font-weight: 500;
+}
+.article_ex3-top{
+    padding: 24px;
+    background-color: #03B2A51A;
+    border-radius: 16px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+.article__bot{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom:48px;
+}
+.article__bottom_link a,
+.article__bottom_link2 a{
+    text-decoration: none;
+    color: #2963A3;
+    font-size: 14px;
+    list-style: none;
+}
+.divider {
+    width: 1200px;
+    height: 1px;
+    background-color: #DEDEDE;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.article__bottom_problem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0; 
+    margin-top: 72px;
+    padding: 0 120px;
+    max-width: 1440px;
+    margin-left: -59px;
+    margin-right: auto;
+   position: relative;
+   margin-bottom: 26px;
+}
+
+.article__bottom_problem1 {
+    flex: 1;
+    max-width: 588px;
+    margin-right: 353px;
+}
+
+.article__bottom_problem1-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #333333;
+    margin: 0 0 24px 0;
+    line-height: 1.2;
+}
+
+.article__bottom_problem1-text {
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.5;
+    display: block;
+    margin-bottom: 32px;
+}
+
+.article__bottom_problem1-button {
+    background-color: #16C8BB;
+    border: none;
+    border-radius: 4px;
+    padding: 20px 24px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    width: 238px;
+    height: 60px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.article__bottom_problem1-button:hover {
+    background-color: #03B2A5;
+}
+
+
+.orange-blob-wrapper {
+    flex: 0 0 auto;
+    width: 272px;
+    height: 240px;
+    margin-right: 300px; 
+    margin-bottom: 60px;
+    z-index: 1;
+    position: relative;
+   overflow: hidden;
+}
+
+.orange-blob {
+    width: 100%;
+    height: 100%;
+    color: #F7A698;
+    
+}
+
+.article__bottom_problem2 {
+    flex: 0 0 520px;
+    height: 330px;
+    position: relative;
+    z-index: 2;
+    margin-right: 100px;
+}
+
+.article__bottom_problem2-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.article__background {
+    position: relative;
+    width: 100vw;
+    left: 0;
+    transform: none;
+    margin-left: 0;
+    margin-right: 0;
+    display: block;
+    overflow: hidden;
+}
+
+.article__background img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #2963A3;
+    padding: 40px 120px 24px 120px;
+}
+
+.footer__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.footer__nav {
+    display: flex;
+    gap: 93px;
+}
+
+.footer__list_first,
+.footer__list_second {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer__link {
+    text-decoration: none;
+    color: #fff;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    transition: opacity 0.3s ease;
+}
+
+.footer__link:hover {
+    opacity: 0.8;
+}
+
+.footer__cent {
+    max-width: 486px;
+}
+
+.footer__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 26px;
+}
+
+.footer__input_wrapper {
+    position: relative;
+    width: 384px;
+    height: 48px;
+    margin-bottom: 8px;
+}
+
+.footer__form_input {
+    width: 98%;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    background-color: white;
+    color: #9D9D9D;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer__submit_btn {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 64px;
+    height: 48px;
+    background-color: #16C8BB;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: background-color 0.3s ease;
+}
+
+.footer__submit_btn:hover {
+    background-color: #03B2A5;
+}
+
+.footer__agreement {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 18px;
+    max-width: 486px;
+}
+
+.footer__right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.footer__lg {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer_lg_img {
+    width: 100px;
+    height: 50px;
+}
+
+.footer__img_right {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.footer__social_list {
+    list-style: none;
+    margin-right: 45px;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+    width: 176px;
+    height: 32px;
+}
+
+.footer__social_item img {
+    width: 32px;
+    height: 32px;
+    transition: opacity 0.3s ease;
+}
+
+.footer__social_item img:hover {
+    opacity: 0.7;
+}
+
+.footer__bottom {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border-top: 1px solid rgba(157, 157, 157, 0.3);
+    padding-top: 24px;
+    gap: 48px;
+}
+
+.footer__copyright {
+    color: #fff;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer__legal,
+.footer__payment {
+    font-size: 14px;
+}
+
+.footer__legal_link,
+.footer__pay_link {
+    color: #fff;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    transition: opacity 0.3s ease;
+}
+
+.footer__legal_link:hover,
+.footer__pay_link:hover {
+    opacity: 0.8;
+}
+@media (max-width: 1201px) and (min-width: 769px) {
+    header{
+        margin: 0;
+         width: 110vw;
+    }
+    .psychologist-sidebar {
+        right: calc((100vw - 1440px) / 2 + 120px);
+        top: 160px;
+    }
+    .article__bottom_problem {
+        width: 100vw;
+        max-width: 100vw;
+        margin-left: 0;
+        padding-left: 120px;
+        padding-right: 120px;
+        box-sizing: border-box;
+    }
+    .divider {
+        width: 90vw;
+        max-width: 100vw;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    footer{
+        width: 110vw;
+    }
+}
+@media (min-width: 1440px) {
+    .article__link_add {
+        display: block !important;
+    }
+    .article__sublist {
+        display: block !important;
+    }
+    .article__list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 1200px) {
+    header{
+        margin: 0;
+        left: 0;
+        padding: 0 20px 0px 50px;
+        gap: 0px;
+        width: 100vw;
+    }
+    .header__list {
+        gap: 10px;
+    }
+    .breadcrumbs{
+        margin-left: 60px;
+    }
+    .header__button{
+        white-space: nowrap;
+        margin-left: 20px;
+        padding: 16px 16px;
+    }
+    .article-header{
+        margin-left: 0;
+    }
+       .article__date {
+        margin-left: 60px;
+        width: 640px;
+    }
+    .article-title {
+        width: 580px;
+    }
+    .article__image {
+        width: 580px;
+        height: auto;
+    }
+    .article__nav {
+        margin-left: 30px;
+        width: 580px;
+    }
+    .article-content p,
+    .quote {
+        width: 580px;
+    }
+    .article_content2 {
+        margin-left: 30px;
+        width: 580px;
+    }
+    .article_content2-img{
+    width: 570px;
+}
+    .article_content2-paragraf3 {
+        width: 480px;
+    }
+    .quote2 {
+        width: 580px;
+        padding: 24px 80px 48px 50px;
+    }
+    .article__bot,
+    .divider,
+    .article__bottom_problem,
+    .article__background{
+        display: none;
+    }
+    .article_ex3-top{
+        margin-bottom: 60px;
+    }
+    footer {
+        padding: 40px 80px 24px 80px;
+        width: 110%;
+    }
+    .footer__top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+        flex-wrap: nowrap;
+        margin-bottom: 20px;
+    }
+    .footer__nav {
+        display: flex;
+        gap: 60px;
+        flex-shrink: 0;
+    }
+    .footer__list_first,
+    .footer__list_second {
+        white-space: nowrap;
+        gap: 12px;
+    }
+    .footer__cent {
+        margin-top: -25px;
+        max-width: 420px;
+        flex-shrink: 1;
+    }
+    .footer__right {
+        flex-shrink: 0;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .footer__input_wrapper {
+        width: 100%;
+        max-width: 370px;
+    }
+    .footer__agreement{
+        width: 485px;
+    }
+    .footer__title {
+        font-size: 18px;
+        line-height: 1.3;
+        margin-bottom: 10px;
+
+    }
+    .footer__lg {
+        justify-content: flex-end;
+    }
+
+    .footer__social_list {
+        margin-right: 0;
+        justify-content: flex-end;
+    }
+    .footer_lg_img {
+        width: 80px;
+        height: 40px;
+    }
+    .footer__img_right {
+        font-size: 18px;
+    }
+    .psychologist-sidebar {
+        right: 0px;
+    }
+    .psychologist-card,
+    .psychologist-card-second,
+    .psychologist-card-third,
+    .psychologist-card-fourth {
+        width: 270px;
+    }
+    .psychologist__button,
+    .psychologist-card-second .details-button {
+        width: 220px;
+    }
+    .psychologist-card-fourth-btn {
+        max-width: 100px;
+    }
+}
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+     .header__burger-menu {
+        display: flex !important; 
+    }
+    .header__list {
+        display: none;
+    }
+    .header {
+        padding: 0 20px;
+    }
+    .header__list {
+        display: none;
+    }
+    .header__button {
+        display: none;
+    }
+    .header__logo {
+        margin-right: 0;
+        width: 120px;
+    }
+    .content-wrapper {
+        width: 100%;
+        max-width: 768px;
+        margin: 0 auto;
+        padding: 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .article__date {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+        margin-left: 0;
+        margin-top: 30px;
+        width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .psychologist-card-second .details-button {
+    width: 100%;
+    background: #35B3A9;
+    color: white;
+    border: none;
+    padding: 16px 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+}
+.psychologist-card-second .details-button-container {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px 16px;
+}
+    .article-title {
+        margin: 0;
+        font-size: 32px;
+        font-weight: bold;
+        color: #333333;
+        width: 100%;
+        text-align: left;
+        line-height: 1.2;
+    }
+    .article__image {
+        display: block;
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        margin: 24px 0 0 0;
+        box-sizing: border-box;
+    }
+    .article__nav {
+        margin-left: 0;
+        width: 100%;
+        margin-top: 12px;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .article__title {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 16px;
+        width: 100%;
+    }
+    .article__list {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    .article__link {
+        width: 100%;
+        padding: 8px 0 8px 25px;
+        box-sizing: border-box;
+    }
+    .article-content {
+        width: 100%;
+        margin: 0;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .article-content h3 {
+        font-size: 24px;
+        font-weight: 700;
+        margin: 32px 0 16px 0;
+        color: #333333;
+        width: 100%;
+    }
+    .article-content p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 16px;
+        width: 100%;
+        color: #333333;
+    }
+    .quote {
+        font-style: italic;
+        margin: 32px 0;
+        padding: 24px;
+        width: 100%;
+        color: #333333;
+        background-color: #F3F7FE;
+        border-radius: 16px;
+        font-size: 16px;
+        line-height: 1.6;
+        position: relative;
+        box-sizing: border-box;
+    }
+    .article_content2 {
+        margin-left: 0;
+        width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .article_content2-h3 {
+        font-weight: 700;
+        font-size: 24px;
+        margin: 32px 0 16px 0;
+        color: #333333;
+        width: 100%;
+    }
+    .article_content2-paragraf,
+    .article_content2-paragraf3,
+    .article_content2-paragraf4 {
+        width: 100%;
+        color: #333333;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 16px;
+    }
+    .article_content2-img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 16px 0;
+        box-sizing: border-box;
+    }
+    .quote2 {
+         background: url(images/background.png);
+    background-position:45% center;
+    background-repeat: no-repeat;
+    padding: 24px 104px 48px 50px;
+    font-style: italic;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 24px;
+    }
+    .article__double {
+        width: 100%;
+        display: flex;
+        margin-top: 24px;
+        gap: 16px;
+    }
+   .article__line-img {
+    display: block;
+    margin: 32px auto;
+    max-width: 100%;
+    height: auto;
+}
+    .article_ex1-top,
+    .article_ex2-top,
+    .article_ex3-top {
+        padding: 24px;
+        border-radius: 16px;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 24px 0;
+    }
+    .article_ex3-top {
+        margin-bottom: 0;
+    }
+    .article_content2-block,
+    .article_content2-block-second {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 24px;
+        width: 100%;
+    }
+    .psychologist-sidebar {
+        position: static;
+        width: 100%;
+        margin: 40px auto 0;
+        padding: 0 16px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: auto;
+        gap: 16px;
+        box-sizing: border-box;
+        order: 2;
+    }
+    .psychologist-card,
+    .psychologist-card-second,
+    .psychologist-card-third,
+    .psychologist-card-fourth {
+        width: 100%;
+        height: auto;
+        margin-bottom: 0;
+        box-sizing: border-box;
+    }
+    .psychologist-card {
+    grid-column: 1;
+    grid-row: 1;
+    height: auto;
+    min-height: 500px;
+}
+    .psychologist-card-second {
+    grid-column: 2;
+    grid-row: 1;
+    height: auto;
+    min-height: 500px;
+}
+       .psychologist-card-third {
+        grid-column: 1;
+        grid-row: 2;
+        background: white;
+        height: 304px;
+        min-height: 304px;
+        max-height: 304px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-sizing: border-box;
+        position: relative;
+        border: 3px solid #EFF5FB;
+        border-radius: 16px;
+    }
+    .psychologist-card-fourth {
+        grid-column: 2;
+        grid-row: 2;
+        border: 3px solid #EFF5FB;
+        background-color: white;
+        padding: 16px;
+        min-height: 60px; 
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .breadcrumbs {
+        margin: 16px 0 0 0;
+        padding: 0 16px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .article_content2-list,
+    .article_content2-list2 {
+        width: 100%;
+        margin: 0 0 24px 0;
+        padding: 0;
+    }
+    .article_content2-item,
+    .article_content2-item2 {
+        width: 100%;
+        padding-left: 25px;
+        box-sizing: border-box;
+    }
+    .article__sublist {
+        margin: 4px 0 4px 20px;
+        width: 100%;
+        padding: 0;
+    }
+    .article__subitem {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .article__bot {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin: 32px 0 48px 0;
+        width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .article__bot,
+    .divider,
+    .article__bottom_problem,
+    .article__background{
+        display: none;
+    }
+    header {
+        padding: 0 16px;
+        width: 100%;
+        height: 60px;
+    }
+    .header__list {
+        display: none;
+    }
+    .header__button {
+        display: none;
+    }
+    .header__burger-menu {
+        display: block;
+    }
+    footer {
+        padding: 32px 16px 24px 16px;
+        width: 100%;
+        margin-top: 40px;
+    }
+    .footer__top {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px 20px;
+        margin-bottom: 32px;
+    }
+    .footer__nav {
+        grid-column: 1;
+        grid-row: 1;
+        justify-content: flex-start;
+        gap: 40px;
+        margin-bottom: 0;
+        margin-right: 10px;
+    }
+    .footer__cent {
+        grid-column: 2;
+        grid-row: 1;
+        max-width: 100%;
+        margin-top: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-bottom: 0;
+    }
+     .footer__right {
+        grid-column: 1 / span 2;
+        grid-row: 2;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-top: 0;
+    }
+    .footer__lg {
+        justify-content: flex-start;
+        margin-bottom: 0;
+    }
+    .footer__social_list {
+        margin-right: 0;
+        justify-content: flex-start;
+        width: auto;
+        margin-top: 0;
+    }
+    }
+    .footer__input_wrapper {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 8px;
+    }
+    .footer__agreement {
+        width: 100%;
+        margin-top: 0;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+    .footer__bottom {
+        width: 100%;
+        gap: 16px;
+        align-items: flex-start;
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(157, 157, 157, 0.3);
+    }
+@media (max-width: 414px) {
+    body {
+        width: 100vw;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+    .header__burger-menu {
+        width: 28px;
+        height: 20px;
+    }
+    .header__burger-line {
+        height: 2.5px;
+    }
+    .header__burger-menu {
+    width: 14px;
+    height: 12px;
+}
+    .header__logo {
+        width: 110px;
+    }
+    .mobile-menu {
+        top: 56px;
+    }
+    .mobile-menu__link {
+        font-size: 15px;
+        padding: 8px 0;
+    }
+    .mobile-menu__button {
+        padding: 14px;
+        font-size: 15px;
+        margin-top: 16px;
+    }
+    header {
+        padding: 0 16px !important;
+        height: 56px;
+        width: 100vw !important;
+        margin: 0 !important;
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        background: white;
+        z-index: 1000;
+    }
+    .header__list, .header__button {
+        display: none;
+    }
+    .header__burger-menu {
+        display: block;
+    }
+    .header__logo {
+        margin-right: 0;
+        width: 120px;
+    }
+    .breadcrumbs {
+        margin: 70px 0 0 0 !important;
+        padding: 0 16px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .breadcrumbs__link {
+        font-size: 12px;
+    }
+    .article__date {
+        margin: 16px 0 0 0 !important;
+        padding: 0 16px;
+        width: 100%;
+        box-sizing: border-box;
+        gap: 8px;
+    }
+    .article-title {
+        font-size: 24px !important;
+        width: 100% !important;
+        margin: 0;
+        line-height: 1.3;
+    }
+    .article__author {
+        font-size: 12px;
+    }
+    .article__image {
+        width: 100% !important;
+        height: 200px !important;
+        margin: 16px 0 0 0 !important;
+        padding: 0;
+        display: block;
+        object-fit: cover;
+    }
+    .article__nav {
+        margin: 24px 0 0 0 !important;
+        padding: 0 16px;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+    .article__title {
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+    .article__list {
+        padding: 0;
+        margin: 0;
+    }
+    .article__link {
+        font-size: 14px;
+        padding: 8px 0 8px 20px;
+        line-height: 1.4;
+    }
+    .article__link::before {
+        font-size: 30px;
+        top: 0;
+        transform: translateY(0);
+        line-height: 0.8;
+    }
+    .article__sublist {
+        margin: 4px 0 4px 15px;
+        padding: 0;
+    }
+    .article__subitem {
+        font-size: 14px;
+        padding: 4px 0;
+    }
+    .article__subitem:nth-child(1),
+    .article__subitem:nth-child(2),
+    .article__subitem:nth-child(3) {
+        padding-left: 10px;
+    }
+    .article-content {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .article-content h3 {
+        font-size: 20px;
+        margin: 24px 0 12px 0;
+    }
+    .article-content p {
+        width: 100% !important;
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+    }
+    .article-content strong {
+        font-weight: 700;
+    }
+    .quote {
+        width: 100% !important;
+        margin: 24px 0;
+        padding: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .quote::before {
+        width: 40px;
+        height: 26px;
+        left: 16px;
+        top: 16px;
+    }
+    .article_content2 {
+        margin: 0 !important;
+        padding: 0 16px;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+    .article_content2-h3 {
+        font-size: 20px;
+        margin: 24px 0 12px 0;
+    }
+    .article_content2-paragraf,
+    .article_content2-paragraf3,
+    .article_content2-paragraf4,
+    .article_content2-block2,
+    .article_content2-block-second2 {
+        width: 100% !important;
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+    }
+    .article_content2-paragraf3 {
+        width: 100% !important;
+    }
+    .article_content2-list,
+    .article_content2-list2 {
+        width: 100%;
+        margin: 0 0 20px 0;
+        padding: 0;
+    }
+    .article_content2-item,
+    .article_content2-item2 {
+        font-size: 14px;
+        padding-left: 20px;
+        line-height: 1.5;
+        margin-bottom: 8px;
+    }
+    .article_content2-item::before,
+    .article_content2-item2::before {
+        font-size: 30px;
+        top: 0;
+        transform: translateY(0);
+        line-height: 0.8;
+    }
+    .article_content2-img {
+        width: 100% !important;
+        height: auto;
+        margin: 16px 0;
+        display: block;
+    }
+    .article__line-img {
+      display: block;
+    margin: 32px auto;
+    max-width: 100%;
+    height: auto;
+    }
+    .quote2 {
+        width: 100% !important;
+        margin: 24px 0;
+        padding: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+        background-position: center;
+    }
+    .article__double {
+        width: 100% !important;
+        flex-direction: column;
+        margin: 20px 0;
+        gap: 12px;
+    }
+    .article__double1-text,
+    .article__double2-text {
+        font-size: 14px;
+        line-height: 1.5;
+        width: 100%;
+    }
+    .article_ex1-top,
+    .article_ex2-top,
+    .article_ex3-top {
+        width: 100% !important;
+        margin: 20px 0;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+    .article_ex1-title,
+    .article_ex2-title,
+    .article_ex3-title {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    .article_content2-block,
+    .article_content2-block-second {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin: 20px 0;
+    }
+    .psychologist-sidebar {
+        position: static !important;
+        width: 100% !important;
+        margin: 32px 0 0 0;
+        padding: 0 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        box-sizing: border-box;
+    }
+    .psychologist-card,
+    .psychologist-card-second,
+    .psychologist-card-third,
+    .psychologist-card-fourth {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    .psychologist-card {
+        height: auto;
+        min-height: auto;
+        padding: 20px;
+    }
+    .psychologist-card-second {
+        height: auto;
+        min-height: auto;
+        padding: 20px;
+    }
+    .psychologist-card-second > img {
+        width: 100px;
+        height: 100px;
+    }
+    .psychologist-card-second .psychologist-name {
+        font-size: 18px;
+    }
+    .psychologist-card-second .psychologist-title-second {
+        font-size: 14px;
+    }
+    .psychologist-card-second .psychologist-stats {
+        font-size: 12px;
+    }
+    .psychologist-card-second .specialization-title {
+        font-size: 15px;
+    }
+    .psychologist-card-second .specialization-item {
+        font-size: 13px;
+    }
+    .psychologist-card-third {
+        height: auto;
+        min-height: auto;
+        margin-bottom: 0 !important;
+        padding: 0;
+    }
+    .psychologist-card-fourth {
+        height: auto;
+        min-height: auto;
+        padding: 20px;
+        margin-bottom: 127px !important;
+    }
+    .psychologist-card-fourth-text {
+        width: 100% !important;
+        font-size: 13px;
+    }
+    .psychologist-card-fourth-btn {
+        width: auto;
+        max-width: 120px;
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+    .psychologist-card-fourth-gift {
+        width: 80px;
+        right: 10px;
+        bottom: 10px;
+    }
+    .psychologist__button,
+    .psychologist-card-second .details-button {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px 16px;
+    }
+    .communication-tabs {
+        position: static;
+        margin: 0 auto 12px;
+        width: 100%;
+        justify-content: center;
+    }
+    .article__bot {
+        width: 100%;
+        padding: 0 16px;
+        margin: 24px 0 32px 0;
+        box-sizing: border-box;
+    }
+    .article__bottom_link a,
+    .article__bottom_link2 a {
+        font-size: 13px;
+    }
+    .article__bot,
+    .divider,
+    .article__bottom_problem,
+    .article__background {
+        display: none !important;
+    }
+    footer {
+        padding: 24px 16px 20px 16px !important;
+        width: 100vw !important;
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+    .footer__top {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-bottom: 24px;
+    }
+    .footer__nav {
+         display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        gap: 0;
+        margin: 0;
+        padding: 0;
+    }
+    .footer__list_first,
+    .footer__list_second {
+        gap: 12px;
+    }
+    .footer__link {
+        font-size: 14px;
+    }
+    .footer__cent {
+        width: 100%;
+        max-width: 100%;
+        margin-top: 0;
+    }
+    .footer__title {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    .footer__input_wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+    .footer__form_input {
+        width: 100%;
+    }
+    .footer__agreement {
+        width: 100%;
+        font-size: 11px;
+        margin-top: 8px;
+    }
+    .footer__right {
+        align-items: flex-start;
+        gap: 16px;
+        margin-top: 16px;
+    }
+    .footer__lg {
+        justify-content: flex-start;
+    }
+    .footer_lg_img {
+        width: 80px;
+        height: 40px;
+    }
+    .footer__img_right {
+        font-size: 18px;
+    }
+    .footer__social_list {
+        margin-right: 0;
+        justify-content: flex-start;
+        width: auto;
+    }
+    .footer__bottom {
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+        padding-top: 20px;
+        margin-top: 20px;
+    }
+    .footer__copyright,
+    .footer__legal,
+    .footer__payment {
+        font-size: 12px;
+    }
+    .article__date,
+    .article__nav,
+    .article-content,
+    .article_content2,
+    .breadcrumbs,
+    .psychologist-sidebar {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    * {
+        max-width: 100vw;
+    }
+}
+@media (max-width: 320px) {
+    body {
+        width: 100vw;
+        min-width: 320px;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+    header {
+        padding: 0 12px !important;
+        height: 52px;
+        width: 100vw !important;
+        margin: 0 !important;
+    }
+    .header__logo {
+        width: 100px;
+        margin-right: auto;
+    }
+    .header__burger-menu {
+        width: 24px;
+        height: 18px;
+        margin-left: 0;
+    }
+    .header__burger-line {
+        height: 2px;
+    }
+    .breadcrumbs {
+        margin: 65px 0 0 0 !important;
+        padding: 0 12px !important;
+    }
+    .breadcrumbs__link {
+        font-size: 11px;
+    }
+    .content-wrapper {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        padding: 0;
+    }
+    .article__date {
+        padding: 0 12px !important;
+        margin: 12px 0 0 0 !important;
+        gap: 6px;
+    }
+    .article-title {
+        font-size: 22px !important;
+        line-height: 1.2;
+        width: 100% !important;
+        max-width: 296px;
+    }
+    .article__author {
+        font-size: 11px;
+    }
+    .article__image {
+        width: 100% !important;
+        height: 160px !important;
+        margin: 12px 0 0 0 !important;
+        object-fit: cover;
+        padding: 0 12px;
+        box-sizing: border-box;
+    }
+    .article__nav {
+        padding: 0 12px !important;
+        width: 100% !important;
+        margin-top: 20px !important;
+    }
+    .article__title {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+    .article__list {
+        width: 100%;
+    }
+    .article__link {
+        font-size: 13px;
+        padding: 6px 0 6px 18px;
+        line-height: 1.3;
+    }
+    .article__link::before {
+        font-size: 24px;
+        top: 50%;
+        transform: translateY(-50%);
+        line-height: 0;
+    }
+    .article__sublist {
+        margin: 2px 0 2px 12px;
+    }
+    .article__subitem {
+        font-size: 13px;
+        padding: 3px 0;
+    }
+    .article__subitem:nth-child(1),
+    .article__subitem:nth-child(2),
+    .article__subitem:nth-child(3) {
+        padding-left: 8px;
+    }
+    .article-content {
+        padding: 0 12px !important;
+        width: 100% !important;
+    }
+    .article-content h3 {
+        font-size: 18px;
+        margin: 20px 0 10px 0;
+    }
+    .article-content p {
+        font-size: 13px;
+        line-height: 1.4;
+        margin-bottom: 12px;
+        width: 100% !important;
+    }
+    .quote {
+        width: 100% !important;
+        margin: 20px 0;
+        padding: 16px;
+        font-size: 13px;
+        line-height: 1.4;
+        box-sizing: border-box;
+    }
+    .quote::before {
+        width: 32px;
+        height: 21px;
+        left: 12px;
+        top: 12px;
+    }
+    cite {
+        font-size: 12px;
+    }
+    .article_content2 {
+        padding: 0 12px !important;
+        width: 100% !important;
+    }
+    .article_content2-h3 {
+        font-size: 18px;
+        margin: 20px 0 10px 0;
+    }
+    .article_content2-paragraf,
+    .article_content2-paragraf3,
+    .article_content2-paragraf4,
+    .article_content2-block2,
+    .article_content2-block-second2,
+    .article__paragr {
+        font-size: 13px;
+        line-height: 1.4;
+        margin-bottom: 12px;
+        width: 100% !important;
+    }
+    .article_content2-list,
+    .article_content2-list2 {
+        margin-bottom: 16px;
+    }
+    .article_content2-item,
+    .article_content2-item2 {
+        font-size: 13px;
+        padding-left: 18px;
+        line-height: 1.3;
+        margin-bottom: 6px;
+    }
+    .article_content2-item::before,
+    .article_content2-item2::before {
+        font-size: 24px;
+        top: 50%;
+        transform: translateY(-50%);
+        line-height: 0;
+    }
+    .article_content2-img {
+        width: 100% !important;
+        height: auto;
+        margin: 12px 0;
+        display: block;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .article__line-img {
+        margin: 20px auto;
+        max-width: 100%;
+        padding: 0 12px;
+        box-sizing: border-box;
+    }
+    .quote2 {
+        width: 100% !important;
+        margin: 20px 0;
+        padding: 16px !important;
+        font-size: 13px;
+        line-height: 1.4;
+        box-sizing: border-box;
+        background-position: center;
+    }
+    .article__double {
+        width: 100% !important;
+        flex-direction: column;
+        margin: 16px 0;
+        gap: 10px;
+    }
+    .article__double1-text,
+    .article__double2-text {
+        font-size: 13px;
+        line-height: 1.4;
+        width: 100%;
+    }
+    .article_ex1-top,
+    .article_ex2-top,
+    .article_ex3-top {
+        width: 100% !important;
+        margin: 16px 0;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+    .article_ex1-title,
+    .article_ex2-title,
+    .article_ex3-title {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+    .article_content2-block,
+    .article_content2-block-second {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+        margin: 16px 0;
+    }
+    .psychologist-sidebar {
+        padding: 0 12px !important;
+        width: 100% !important;
+        margin: 24px 0 0 0;
+        gap: 12px;
+    }
+    .psychologist-card,
+    .psychologist-card-second,
+    .psychologist-card-third,
+    .psychologist-card-fourth {
+        width: 296px !important;
+        margin: 0 auto !important;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+    .psychologist-card {
+        height: auto;
+        min-height: 400px;
+    }
+    .psychologist-card-second {
+        height: auto;
+        min-height: 480px;
+    }
+    .psychologist-card-second > img {
+        width: 80px;
+        height: 80px;
+    }
+    .psychologist-card-second .psychologist-name {
+        font-size: 16px;
+    }
+    .psychologist-card-second .psychologist-title-second {
+        font-size: 13px;
+    }
+    .psychologist-card-second .psychologist-stats {
+        font-size: 11px;
+    }
+    .psychologist-card-second .specialization-title {
+        font-size: 14px;
+    }
+    .psychologist-card-second .specialization-item {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+    .psychologist-card-third {
+        height: auto;
+        min-height: 280px;
+        padding: 0;
+    }
+    .psychologist-card-fourth {
+        height: auto;
+        min-height: 280px;
+        margin-bottom: 80px !important;
+    }
+    .psychologist-card-fourth-h4 {
+        font-size: 16px;
+    }
+    .psychologist-card-fourth-text {
+        width: 100% !important;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+    .psychologist-card-fourth-price {
+        font-size: 20px;
+    }
+    .psychologist-card-fourth-btn {
+        width: 100%;
+        max-width: 120px;
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+    .psychologist-card-fourth-gift {
+        width: 70px;
+        right: 8px;
+        bottom: 8px;
+    }
+    .psychologist__button,
+    .psychologist-card-second .details-button {
+        width: 100%;
+        font-size: 13px;
+        padding: 10px 12px;
+        border-radius: 4px;
+    }
+    .communication-tabs {
+        position: static;
+        margin: 0 auto 10px;
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        display: flex;
+        gap: 8px;
+    }
+    .tab-item {
+        font-size: 11px;
+        padding: 4px 8px;
+        white-space: nowrap;
+    }
+    .article__bot {
+        padding: 0 12px !important;
+        margin: 20px 0 24px 0;
+    }
+    .article__bottom_link a,
+    .article__bottom_link2 a {
+        font-size: 12px;
+    }
+    footer {
+        padding: 20px 12px 16px 12px !important;
+        width: 100vw !important;
+    }
+    .footer__top {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-bottom: 24px;
+    }
+    .footer__nav {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        gap: 100px;
+        margin: 0;
+        padding: 0;
+    }
+    .footer__submit_btn{
+        display: none;
+    }
+    .footer__list_first {
+        width: 48%;
+        text-align: left;
+        padding-right: 4px;
+    }
+    .footer__list_second {
+        width: 48%;
+        text-align: left;
+        padding-left: 4px;
+    }
+    .footer__link {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+    .footer__cent {
+        width: 100%;
+        max-width: 296px;
+        margin-top: 0;
+    }
+    .footer__title {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+    .footer__input_wrapper {
+        width: 100%;
+        height: 44px;
+    }
+    .footer__form_input {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+    .footer__submit_btn {
+        width: 60px;
+        height: 44px;
+    }
+    .footer__agreement {
+        font-size: 10px;
+        line-height: 1.3;
+        width: 100%;
+    }
+    .footer__right {
+        align-items: flex-start;
+        gap: 12px;
+        margin-top: 12px;
+        width: 100%;
+    }
+    .footer__lg {
+        justify-content: flex-start;
+        width: 100%;
+    }
+    .footer_lg_img {
+        width: 70px;
+        height: 35px;
+    }
+    .footer__img_right {
+        font-size: 16px;
+    }
+    .footer__social_list {
+        margin-right: 0;
+        justify-content: flex-start;
+        width: 100%;
+        gap: 12px;
+    }
+    .footer__social_item img {
+        width: 28px;
+        height: 28px;
+    }
+    .footer__bottom {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+        padding-top: 16px;
+        margin-top: 16px;
+        width: 100%;
+    }
+    .footer__copyright,
+    .footer__legal,
+    .footer__payment {
+        font-size: 11px;
+    }
+    .article__date,
+    .article__nav,
+    .article-content,
+    .article_content2,
+    .breadcrumbs,
+    .psychologist-sidebar,
+    .article__bot {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        display: block;
+        float: none;
+    }
+    * {
+        max-width: 100vw;
+        box-sizing: border-box;
+    }
+    html, body {
+        overflow-x: hidden;
+        position: relative;
+    }
+}
